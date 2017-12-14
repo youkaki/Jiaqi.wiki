@@ -5,5 +5,7 @@ Materials:
 I tried to use different kinds of plastic and paper to show my projection.
 Finally, I decided to use translucent paper as the medium to show the sketch. Because audience could see sketch clearly from both sides.
 
+My final sketch: http://alpha.editor.p5js.org/orlayang/sketches/rkQkoG1MM
+
 
 [Final Project Video](https://www.youtube.com/watch?v=PDcCuscIDiI&feature=youtu.be)
