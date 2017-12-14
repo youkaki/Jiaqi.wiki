@@ -3,7 +3,7 @@ Getting the inspiration from the Chinese idiom: The beautiful illusion in the mi
 
 Materials:
 I tried to use different kinds of plastic and paper to show my projection.
-Finally, I decided to use translucent paper as the medium to show the sketch. Because audience could see sktch clearly from both sides.
+Finally, I decided to use translucent paper as the medium to show the sketch. Because audience could see sketch clearly from both sides.
 
 
 [Final Project Video](https://www.youtube.com/watch?v=PDcCuscIDiI&feature=youtu.be)
