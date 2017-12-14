@@ -11,3 +11,4 @@ My final sketch: http://alpha.editor.p5js.org/orlayang/sketches/rkQkoG1MM
 [Final Project Video](https://www.youtube.com/watch?v=PDcCuscIDiI&feature=youtu.be)
 
 http://alpha.editor.p5js.org/orlayang/sketches/rkQkoG1MM)
+![](https://github.com/youkaki/Jiaqi/blob/master/final%20project.jpg)
